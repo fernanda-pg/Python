@@ -1,0 +1,6 @@
+print("Hola!\n")
+min = input("introduce una vocal en minuscula: ")
+may = input("\nAhora intrduce una letra cuales quiera en MAYUSCULA: ")
+min = min.upper()
+may = may.lower()
+print(min, may)
